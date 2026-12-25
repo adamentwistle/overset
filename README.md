@@ -1,6 +1,6 @@
 ![Overset. See what an update changed in your apps.](docs/images/banner.png)
 
-**Apps change their wording when they update, and most never mention it. Overset shows you what changed, line by line.**
+**Apps change their wording when they update, and the release notes don’t always say so. Overset shows you what changed, line by line.**
 
 Say a parcel app updates overnight. In Overset you would see:
 
