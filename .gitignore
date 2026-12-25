@@ -1,0 +1,16 @@
+.gradle/
+.kotlin/
+.idea/
+*.iml
+build/
+local.properties
+.DS_Store
+
+# Compiled text tables used for testing by hand
+*.arsc
+
+# Keys never belong here
+*.keystore
+*.jks
+*.p12
+keystore.properties
